@@ -1,6 +1,7 @@
 # Documenting the design process
+The development process of ZenStates has been iterative and user-centered. 
 
-The development process of ZenStates has been iterative and user-centered. Steps so far included: 
+Steps so far included: 
 
 1. Initial requirements elicitation for the system (here) & Informal conversations with two expert users: Chris Salter—here—and Harry Smoak—here;
 2. Analysis of existing alternatives (procedure here; spreadsheet here); 
