@@ -1,9 +1,10 @@
 # Documenting the design process
 The development process of ZenStates has been iterative and user-centered. 
 
-Steps so far included: 
+Steps that have been documented include: 
 
-1. Initial requirements elicitation for the system (here) & Informal conversations with two expert users: Chris Salter—here—and Harry Smoak—here;
+1. [Initial requirements elicitation](https://github.com/qualified-self/documents/blob/master/cue%20trigger%20system/Meeting%20-%20August%2015%202016.md) for the system & Informal conversations with two expert users: [Chris Salter](https://github.com/qualified-self/documents/blob/master/cue%20trigger%20system/Meeting%20-%20September%208%202016.md) and [Harry Smoak](https://github.com/qualified-self/documents/blob/master/cue%20trigger%20system/Meeting%20-%20September%2013%202016.md);
+
 2. Analysis of existing alternatives (procedure here; spreadsheet here); 
 3. Interviews with expert users (here);
 4. Paper prototypes (here and here);
